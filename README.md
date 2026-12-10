@@ -76,10 +76,6 @@
 
 ---
 
-
-
----
-
 ## Connect With Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-Aditya_Mahekar-181717?style=for-the-badge&logo=github)](https://github.com/adityaamahekar)
