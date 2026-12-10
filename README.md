@@ -11,7 +11,6 @@
 - 💻 Interested in Software Development and Backend Development.
 - 🌱 Currently strengthening my Java, SQL and Data Structures skills.
 - 🚀 Learning through practical projects and hands-on development.
-- 🎯 Working towards becoming an industry-ready software engineer.
 
 ---
 
