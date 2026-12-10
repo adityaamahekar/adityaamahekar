@@ -46,13 +46,30 @@
 
 ## Featured Projects
 
+### Major Projects
+
 | Project | Description | Technologies |
 |---|---|---|
 | [Apartment Management System](https://github.com/adityaamahekar/apartment-management-system) | Web application for apartment management | HTML, CSS, JavaScript |
-| [Habit Tracker](https://github.com/adityaamahekar/Habit-Tracker) | Web application for tracking daily habits | HTML, CSS, JavaScript |
-| [Multi-Level Guessing Game](https://github.com/adityaamahekar/Multi_Level_Guessing_Game-main) | Interactive guessing game with difficulty levels | HTML, CSS, JavaScript |
-| [Java Programming](https://github.com/adityaamahekar/AOOC) | Java programming and object-oriented programming practice | Java |
-| [Data Structures and Algorithms](https://github.com/adityaamahekar/DSA) | Academic data structures and algorithm implementations | C |
+| [AI SQL Database Assistant](https://github.com/adityaamahekar/ai-sql-database-assistant) | SQL database assistant project | SQL |
+| [Habit Tracker](https://github.com/adityaamahekar/habit-tracker) | Web application for tracking daily habits | HTML, CSS, JavaScript |
+
+### Technical Fundamentals
+
+| Repository | Description | Language |
+|---|---|---|
+| [Java Programming](https://github.com/adityaamahekar/java-programming) | Core Java and object-oriented programming practice | Java |
+| [Data Structures and Algorithms](https://github.com/adityaamahekar/data-structures-and-algorithms) | Data structures and algorithm implementations | C |
+| [Python Programming](https://github.com/adityaamahekar/python-programming) | Python programming practice | Python |
+
+### Academic & Beginner Projects
+
+| Repository | Description |
+|---|---|
+| [Artificial Intelligence Practice](https://github.com/adityaamahekar/artificial-intelligence-practice) | Academic AI programming exercises |
+| [Web Development Practice](https://github.com/adityaamahekar/web-development-practice) | Web development fundamentals and practice |
+| [Multi-Level Guessing Game](https://github.com/adityaamahekar/multi-level-guessing-game) | Interactive guessing game |
+| [Python Mini Project](https://github.com/adityaamahekar/mini-project-python) | Academic Python mini project |
 
 ---
 
