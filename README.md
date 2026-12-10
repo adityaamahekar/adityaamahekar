@@ -66,14 +66,6 @@
 - Writing Clean and Maintainable Code
 - Building Real-World Software Projects
 
-## Learning Roadmap
-
-- [ ] Advanced Java
-- [ ] Spring Boot
-- [ ] REST API Development
-- [ ] Backend Project Development
-- [ ] Software Testing and Deployment
-
 ---
 
 ## Connect With Me
