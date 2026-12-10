@@ -76,11 +76,7 @@
 
 ---
 
-## GitHub Activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=adityaamahekar&show_icons=true&theme=transparent&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=adityaamahekar&layout=compact&theme=transparent&hide_border=true)
 
 ---
 
